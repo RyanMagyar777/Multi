@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Platform Shortcut Hub",
+  "description": "An interactive utility to compile, configure, and simulate shortcuts and macros across different platforms including macOS, Windows, Linux, iOS, Android, and Web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
